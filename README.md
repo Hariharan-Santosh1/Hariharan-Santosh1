@@ -1,4 +1,4 @@
-<h1 align="center">Hari Haran</h1>
+<h1 align="center"> Hariharan Santosh</h1>
 <p align="center">
   Marine biology student exploring coral ecology, genomics and remote sensing, using data to support conservation.
 </p>
