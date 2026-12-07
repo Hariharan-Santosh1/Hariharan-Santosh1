@@ -12,27 +12,39 @@
 
 ---
 
-## About me
+# Between the Reef and the Research
 
-Hi, I'm Hari Haran 👋 I'm doing a **Master of Marine Biology at James Cook University**, and I'm part of the [JCU Bioinformatics](https://github.com/JCUBioinformatics) community.
+*A little about me, what interests me and how I got into marine biology.*
 
-I've always loved the ocean and the life it supports. What began as simple curiosity about marine life has become a drive to understand how these ecosystems work, what puts them at risk and, above all, how we can protect them. The more I learn, the more I want to turn that understanding into conservation that actually happens.
+Hi, I'm Hari Haran, and I'm doing a Master of Marine Biology at James Cook University (JCU) in Townsville, Australia.
 
-### 📊 Where biology meets data
+I've always been drawn to the ocean and the variety of life it holds. That curiosity grew into wanting to understand how marine ecosystems work, what pressures they face, and how research can help protect them. The further I get into my studies, the more I want to apply what I learn to real conservation work.
 
-What excites me most is where marine biology meets data science and technology. Data can show patterns you'd never spot by looking alone, whether that's an ecosystem changing over time or where species and habitats sit across a landscape.
+## Where biology meets data
 
-My uni projects have given me hands-on experience with **R**, **Google Earth Engine** and **remote sensing**, working with everything from survey datasets to satellite imagery. I'm also drawn to **coral ecology**, **marine genomics** and **science communication**, and I like pulling these together to make sense of messy ecological questions and explain the findings in a way that helps people make decisions.
+I'm most interested in how marine biology connects with data science and technology. Data can show ecological patterns, track environmental change and reveal where species and habitats occur, and I enjoy figuring out how to get those answers.
 
-### 🤿 Beyond the screen
+My university projects have given me experience with R, Google Earth Engine and remote sensing, using ecological datasets and satellite imagery. I've also worked on projects in coral ecology, marine genomics and science communication. What I like most is pairing biological knowledge with analytical tools to answer ecological questions, then explaining the findings clearly.
 
-Diving is my biggest passion outside uni. As a **Rescue Diver**, I've explored underwater, including artificial reef sites, and seen marine ecosystems in ways that textbooks and datasets can't show. No two dives are the same, and each one deepens how much I value the underwater world.
+## Beyond the screen
 
-### 🌱 How I work
+Outside my studies, diving is one of my biggest interests. I'm a Rescue Diver and have dived several underwater environments, including artificial reef sites. Seeing marine ecosystems first-hand has changed how I think about what I study and made me more committed to conservation. I want to keep building my diving experience and eventually move into technical diving.
 
-I'm curious, adaptable and I stick with things. I like stepping out of my comfort zone, taking on something new and learning as I go. Every new experience is a chance to grow, both as a person and as an aspiring marine scientist.
+## How I work
 
+I'm curious, and I enjoy learning things that push me to think differently. I value adaptability, patience and persistence, and I'm happy to step outside my comfort zone for a new experience. I also think good research depends on careful planning, attention to detail and being willing to learn from mistakes.
+
+My main career interest is coral reef restoration, especially the conservation and rehabilitation of India's coral ecosystems, with a focus on the Tamil Nadu coast. Over the long term, I want to build the knowledge and hands-on experience to contribute to restoration projects, and one day start an ocean conservation organisation of my own.
+
+I'm still at the start of my career, with plenty left to learn.
+
+## Explore my academic work
+
+This e-portfolio collects my academic projects, with an emphasis on data analysis, spatial ecology, remote sensing and computational methods in marine science. You'll find the research questions I've worked on, the tools I used to answer them, and the skills I've built during my Master of Marine Biology at JCU.
+
+[Explore my e-portfolio](https://sites.google.com/view/hariharansantosh/home)
 ---
+
 
 ## Engineering toolkit
 
