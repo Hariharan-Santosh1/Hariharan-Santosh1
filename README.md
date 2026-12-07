@@ -52,7 +52,7 @@ This e-portfolio collects my academic projects, with an emphasis on data analysi
 |---|---|
 | Metagenomics | Flye (long-read assembly), binning, bin quality checks, taxonomy, gene annotation, metabolic pathways |
 | Data analysis | R, RMarkdown, reproducible HTML reports |
-| Computing | Bash, SLURM job scripts, Linux HPC |
+| Computing | Bash, SLURM job scripts |
 | Spatial data | Google Earth Engine (JavaScript), remote sensing |
 | Workflow | Git, GitHub |
 
