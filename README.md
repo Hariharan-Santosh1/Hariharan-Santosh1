@@ -58,10 +58,10 @@ This e-portfolio collects my academic projects, with an emphasis on data analysi
 
 ## Featured projects
 
-- 🧬 **[blackband-metagenome](https://github.com/Hariharan-Santosh1/blackband-metagenome)**: a full metagenomic pipeline on Black Band Disease, from Nanopore reads through assembly, binning, taxonomy and metabolic pathways.
-- 🌊 **[R4MarineScience](https://github.com/Hariharan-Santosh1/R4MarineScience)**: R workflows for marine science data.
-- 🎣 **[Queensland_Fisheries](https://github.com/Hariharan-Santosh1/Queensland_Fisheries)**: analysis of Queensland fisheries data.
-- 🛰️ **[Google-Earth-Engine](https://github.com/Hariharan-Santosh1/Google-Earth-Engine)**: remote sensing scripts in JavaScript.
+- **[blackband-metagenome](https://github.com/Hariharan-Santosh1/blackband-metagenome)**: a full metagenomic pipeline on Black Band Disease, from Nanopore reads through assembly, binning, taxonomy and metabolic pathways.
+- **[R4MarineScience](https://github.com/Hariharan-Santosh1/R4MarineScience)**: R workflows for marine science data.
+- **[Queensland_Fisheries](https://github.com/Hariharan-Santosh1/Queensland_Fisheries)**: analysis of Queensland fisheries data.
+- **[Google-Earth-Engine](https://github.com/Hariharan-Santosh1/Google-Earth-Engine)**: remote sensing scripts in JavaScript.
 
 ## Get in touch
 
