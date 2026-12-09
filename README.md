@@ -16,7 +16,7 @@
 
 *A little about me, what interests me and how I got into marine biology.*
 
-Hi, I'm Hari Haran, and I'm doing a Master of Marine Biology at James Cook University (JCU) in Townsville, Australia.
+Hi, I'm Hariharan, and I'm doing a Master of Marine Biology at James Cook University (JCU) in Townsville, Australia.
 
 I've always been drawn to the ocean and the variety of life it holds. That curiosity grew into wanting to understand how marine ecosystems work, what pressures they face, and how research can help protect them. The further I get into my studies, the more I want to apply what I learn to real conservation work.
 
