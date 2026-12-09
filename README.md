@@ -42,7 +42,9 @@ I'm still at the start of my career, with plenty left to learn.
 
 This e-portfolio collects my academic projects, with an emphasis on data analysis, spatial ecology, remote sensing and computational methods in marine science. You'll find the research questions I've worked on, the tools I used to answer them, and the skills I've built during my Master of Marine Biology at JCU.
 
-***[Explore my e-portfolio](https://sites.google.com/view/hariharansantosh/home)
+[Explore my e-portfolio](https://sites.google.com/view/hariharansantosh/home)
+
+
 ---
 
 
