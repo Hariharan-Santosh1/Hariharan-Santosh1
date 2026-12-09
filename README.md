@@ -1,4 +1,4 @@
-<h1 align="center"> Hariharan Santosh</h1>
+<h1 align="center">Hariharan Santosh</h1>
 <p align="center">
   Marine biology student exploring coral ecology, genomics and remote sensing, using data to support conservation.
 </p>
@@ -44,26 +44,24 @@ This e-portfolio collects my academic projects, with an emphasis on data analysi
 
 [Explore my e-portfolio](https://sites.google.com/view/hariharansantosh/home)
 
-
 ---
 
-
-## Engineering toolkit
+## Toolkit
 
 | Area | Tools |
 |---|---|
 | Metagenomics | Flye (long-read assembly), binning, bin quality checks, taxonomy, gene annotation, metabolic pathways |
-| Data analysis | R, RMarkdown, reproducible HTML reports |
+| Data analysis | R (tidyverse, ggplot2), RMarkdown, Quarto, reproducible HTML reports |
 | Computing | Bash, SLURM job scripts |
 | Spatial data | Google Earth Engine (JavaScript), remote sensing |
 | Workflow | Git, GitHub |
 
 ## Featured projects
 
-- **[blackband-metagenome](https://github.com/Hariharan-Santosh1/blackband-metagenome)**: a full metagenomic pipeline on Black Band Disease, from Nanopore reads through assembly, binning, taxonomy and metabolic pathways.
-- **[R4MarineScience](https://github.com/Hariharan-Santosh1/R4MarineScience)**: R workflows for marine science data.
-- **[Queensland_Fisheries](https://github.com/Hariharan-Santosh1/Queensland_Fisheries)**: analysis of Queensland fisheries data.
-- **[Google-Earth-Engine](https://github.com/Hariharan-Santosh1/Google-Earth-Engine)**: remote sensing scripts in JavaScript.
+- **[blackband-metagenome](https://github.com/Hariharan-Santosh1/blackband-metagenome):** a metagenomic pipeline for black band disease. Nanopore reads were assembled with Flye and grouped into 71 bins, two of them over 97% complete, then classified and screened for metabolic pathways.
+- **[R4MarineScience](https://github.com/Hariharan-Santosh1/R4MarineScience):** R workflows that turn messy estuary catch and sensor data into clean tables and figures. Barramundi catch was highest upstream, at 4.80 fish per sampling event against 1.57 in the marine zone.
+- **[Queensland_Fisheries](https://github.com/Hariharan-Santosh1/Queensland_Fisheries):** analysis of non-target animal deaths in the Queensland Shark Control Program. 2,206 animals died between 1996 and 2025, and nets caused far more of those deaths than drumlines.
+- **[Google-Earth-Engine](https://github.com/Hariharan-Santosh1/Google-Earth-Engine):** Earth Engine scripts that measure coral habitat within snorkelling distance of eight research stations, and show how little of each deep sea zone sits inside a marine protected area (9.3% of the ocean is covered by marine MPAs).
 
 ## Get in touch
 
